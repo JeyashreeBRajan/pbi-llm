@@ -1,0 +1,3 @@
+{
+  "dax": "EVALUATE\nSUMMARIZECOLUMNS(\n    'Sheet1'[Year],\n    \"Total Sales\",\n    SUM('Sheet1'[Sales])\n)\n\nNote: This DAX query assumes the existence of a 'Year' column in the 'Sheet1' table. If the 'Year' column does not exist, you would need to create it using a calculated column."
+}

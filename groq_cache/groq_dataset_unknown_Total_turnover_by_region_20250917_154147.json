@@ -1,0 +1,3 @@
+{
+  "dax": "EVALUATE\nSUMMARIZECOLUMNS(\n    'Sheet1'[Region],\n    \"Total Turnover\", SUM('Sheet1'[Sales])\n)"
+}

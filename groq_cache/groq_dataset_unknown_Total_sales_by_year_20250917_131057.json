@@ -1,0 +1,3 @@
+{
+  "dax": "EVALUATE\nSUMMARIZECOLUMNS(\n    YEAR('Sheet1'[Order Date]),\n    \"Total Sales\", SUM('Sheet1'[Sales])\n)"
+}

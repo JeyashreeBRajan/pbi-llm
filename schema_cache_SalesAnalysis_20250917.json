@@ -1,0 +1,106 @@
+{
+  "tables": [
+    {
+      "name": "Sheet1",
+      "columns": [
+        {
+          "name": "RowNumber-2662979B-1795-4F74-8F37-6A1BA8059B61",
+          "datatype": "integer"
+        },
+        {
+          "name": "Row ID+O6G3A1:R6",
+          "datatype": "integer"
+        },
+        {
+          "name": "Order ID",
+          "datatype": "string"
+        },
+        {
+          "name": "Order Date",
+          "datatype": "datetime"
+        },
+        {
+          "name": "Ship Date",
+          "datatype": "datetime"
+        },
+        {
+          "name": "Ship Mode",
+          "datatype": "string"
+        },
+        {
+          "name": "Customer ID",
+          "datatype": "string"
+        },
+        {
+          "name": "Customer Name",
+          "datatype": "string"
+        },
+        {
+          "name": "Segment",
+          "datatype": "string"
+        },
+        {
+          "name": "Country",
+          "datatype": "string"
+        },
+        {
+          "name": "City",
+          "datatype": "string"
+        },
+        {
+          "name": "State",
+          "datatype": "string"
+        },
+        {
+          "name": "Region",
+          "datatype": "string"
+        },
+        {
+          "name": "Product ID",
+          "datatype": "string"
+        },
+        {
+          "name": "Category",
+          "datatype": "string"
+        },
+        {
+          "name": "Sub-Category",
+          "datatype": "string"
+        },
+        {
+          "name": "Product Name",
+          "datatype": "string"
+        },
+        {
+          "name": "Sales",
+          "datatype": "decimal"
+        },
+        {
+          "name": "Quantity",
+          "datatype": "integer"
+        },
+        {
+          "name": "Profit",
+          "datatype": "decimal"
+        },
+        {
+          "name": "Returns",
+          "datatype": "string"
+        },
+        {
+          "name": "Payment Mode",
+          "datatype": "string"
+        },
+        {
+          "name": "AvgDeliveryDays",
+          "datatype": "boolean"
+        },
+        {
+          "name": "Order Sales YTD",
+          "datatype": "boolean"
+        }
+      ]
+    }
+  ],
+  "relationships": []
+}

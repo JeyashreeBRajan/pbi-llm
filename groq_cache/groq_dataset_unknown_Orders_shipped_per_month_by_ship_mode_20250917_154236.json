@@ -1,0 +1,3 @@
+{
+  "dax": "EVALUATE\nSUMMARIZECOLUMNS(\n    'Sheet1'[Ship Mode],\n    MONTH('Sheet1'[Ship Date]),\n    \"Orders Shipped\", COUNT('Sheet1'[Order ID])\n)"
+}

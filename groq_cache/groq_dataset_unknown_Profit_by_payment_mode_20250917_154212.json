@@ -1,0 +1,3 @@
+{
+  "dax": "EVALUATE\nSUMMARIZECOLUMNS(\n    'Sheet1'[Payment Mode],\n    \"Total Profit\", SUM('Sheet1'[Profit])\n)"
+}
